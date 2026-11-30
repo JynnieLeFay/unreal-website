@@ -6592,6 +6592,33 @@ body.home-page-body .hero-guild-logo {
   margin: 0;
   background: #100705;
 }
+.achievement-card-image--portrait {
+  aspect-ratio: auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 360px;
+}
+.achievement-card-image.achievement-card-image--portrait img {
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: 78vh;
+  object-fit: contain;
+}
+.achievement-level-label {
+  position: absolute;
+  right: 12px;
+  bottom: 5%;
+  left: 12px;
+  color: #f0c15b;
+  font-size: clamp(24px, 4vw, 52px);
+  font-weight: 800;
+  letter-spacing: .06em;
+  line-height: 1.1;
+  text-align: center;
+  text-shadow: 0 2px 3px #100705, 0 0 10px rgba(0, 0, 0, .85);
+}
 .achievement-card-image img {
   display: block;
   width: 100%;
@@ -6637,6 +6664,7 @@ body.home-page-body .hero-guild-logo {
   .achievement-filters { gap: 8px; margin-bottom: 18px; }
   .achievement-filters button { padding: 8px 12px; }
   .achievement-card-image { aspect-ratio: 1.7 / 1; }
+  .achievement-card-image--portrait { aspect-ratio: auto; min-height: 300px; }
   .achievement-card-copy { padding: 18px 18px 20px; }
 }
 
